@@ -1,0 +1,26 @@
+export const products = [
+  { id: 'statement-earrings', name: 'Colourful Statement Earrings', category: 'earrings', price: 4000, image: 'statement-earrings.jpg', groups: [], description: 'Statement earrings in colourful baguette crystals. Available as seen.' },
+  { id: 'pearl-cluster', name: 'Pearl Cluster Earrings', category: 'earrings', price: 3500, image: 'pearl-cluster-gold.jpg', groups: ['pcolor'], description: 'Pearl and crystal cluster earrings, in gold or silver.' },
+  { id: 'petal-earrings', name: 'Pearl Petal Drop Earrings', category: 'earrings', price: 3500, image: 'petal-earrings.jpg', groups: [], description: 'Pearl-finish petal drop earrings with a pearl stud top.' },
+  { id: 'shell-earrings', name: 'Gold Frame Shell Earrings', category: 'earrings', price: 3500, image: 'shell-earrings.jpg', groups: [], description: 'Gold-framed drop earrings set with shell pieces and crystals.' },
+  { id: 'fruit-earrings', name: 'Crystal Fruit Drop Earrings', category: 'earrings', price: 3500, image: 'fruit-earrings.jpg', groups: [], description: 'Crystal fruit drop earrings in amber and blush pink.' },
+  { id: 'earring-set-six', name: '6-Pair Fashion Earring Set', category: 'earrings', price: 4500, image: 'earring-set-six.jpg', groups: [], description: 'Six pairs in one set: crystal studs, heart studs, pearl hoops and twisted gold hoops. One set, multiple ways to slay.' },
+  { id: 'cherry-necklace', name: 'Cherry Charm Necklace', category: 'necklaces', price: 3000, image: 'cherry-necklace.jpg', groups: [], description: 'A gold chain necklace with a red cherry charm.' },
+  { id: 'couple-hearts', name: 'Couple Heart Necklaces (pair)', category: 'necklaces', price: 5000, image: 'couple-hearts.jpg', groups: [], description: 'Matching half-heart pendants on black cords, one for each of you.' },
+  { id: 'pearl-bow-set', name: '2-Piece Pearl Bow Set (necklace and earrings)', category: 'sets', price: 4000, image: 'pearl-bow-set.jpg', groups: [], description: 'A two-piece beaded set: pearl necklace with a bow charm and matching bow earrings. Available as seen for instant pick up.' },
+  { id: 'pearl-rose-set', name: 'Pearl Necklace and Crystal Rose Earrings', category: 'sets', price: 4000, image: 'pearl-rose-set.jpg', groups: [], description: 'A pearl necklace with crystal rose earrings and a pearl drop.' },
+  { id: 'heart-set', name: 'Crystal Heart Set (earrings, necklace and ring)', category: 'sets', price: 5000, image: 'heart-set.jpg', groups: [], description: 'A complete set in silver: heart earrings, necklace and ring.' },
+  { id: 'knot-set', name: 'Gold Knot Set (earrings, necklace, ring and bangle)', category: 'sets', price: 8000, image: 'knot-set.jpg', groups: [], description: 'A gold knot set: earrings, necklace, ring and bangle.' },
+  { id: 'rose-wings-set', name: 'Rose and Wings Set (earrings and necklace)', category: 'sets', price: 6000, image: 'rose-wings-set.jpg', groups: [], description: 'A stainless steel set: red rose earrings and a winged-heart necklace with a rose pendant.' },
+  { id: 'acrylic-set', name: 'Acrylic Jewelry Set (statement earrings, ring and 5 bangles)', category: 'sets', price: 6000, image: 'acrylic-set.jpg', groups: [], description: 'A colourful acrylic set: statement earrings, a matching ring and a set of 5 bangles. Perfect for brunch looks, outings and parties.' },
+  { id: 'ring-hand-chain', name: 'Ring Hand Chain', category: 'bracelets', price: 3000, image: 'hand-chain-gold.jpg', groups: ['hcolor'], description: 'Every lady deserves a ring hand chain. Available in gold or silver for instant pick up.' },
+  { id: 'tennis-bracelet', name: 'Crystal Tennis Bracelet', category: 'bracelets', price: 4500, image: 'bracelet-red-apple.jpg', groups: ['tstyle'], description: 'A stainless steel crystal tennis bracelet with a charm.' },
+  { id: 'coin-cuff', name: 'Gold Coin Charm Cuff Bangle', category: 'bangles', price: 4500, image: 'coin-cuff.jpg', groups: [], description: 'An open gold cuff with beaded detail and coin charms.' },
+  { id: 'statement-cuff', name: 'Statement Gold Cuff', category: 'bangles', price: 4500, image: 'cuff-wide.jpg', groups: ['cstyle'], description: 'A bold gold statement cuff in a textured finish.' },
+  { id: 'wrist-stack', name: 'Wrist Stack (box, wristwatch and bracelets)', category: 'watches', price: 16000, image: 'wrist-stack-classic.jpg', groups: ['wstyle'], description: 'A wrist stack: it consists of a box, wristwatch and bracelets.' },
+  { id: 'womens-watch', name: 'Women\'s Wristwatch', category: 'watches', price: 8000, image: 'womens-watch.jpg', groups: ['wcolor'], description: 'A women\'s crystal-link wristwatch, available in silver and gold.' },
+  { id: 'boxed-classic', name: 'Fully Boxed Classic Wristwatch', category: 'watches', price: 12000, image: 'boxed-classic-watch.jpg', groups: ['bcolor'], description: 'A fully boxed classic wristwatch in a choice of dial colours.' },
+  { id: 'poedagar-silver', name: 'Poedagar Wristwatch (silver)', category: 'watches', price: 28000, image: 'poedagar-silver.jpg', groups: [], description: 'A luxury Poedagar wristwatch.' },
+]
+
+export const featuredIds = ['wrist-stack', 'heart-set', 'pearl-cluster', 'ring-hand-chain', 'pearl-bow-set', 'knot-set', 'womens-watch', 'statement-earrings']
